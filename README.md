@@ -29,4 +29,4 @@ interesa que el software resuelva el problema del negocio, no solo que funcione.
 
 ### Contacto
 
-[LinkedIn](https://www.linkedin.com/in/rodri-dominguez-b8b320238/) · [Sitio](https://roezdominguez.github.io) · roezdominguez@gmail.com
+[LinkedIn](https://www.linkedin.com/in/roezdominguez) · [Sitio](https://roezdominguez.github.io) · roezdominguez@gmail.com
